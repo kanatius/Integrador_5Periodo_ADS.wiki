@@ -216,3 +216,6 @@ A estrutura de retorno é um array da estrutura ilustrada na **Figura 5**.
 
 #### Estrutura de Retorno
 
+***
+A estrutura de retorno desse serviço é a estrutura de retorno dentro do _else_ na **Figura 1**, porém com status _true_ ou _false_, dependendo do resultado da solicitação.
+***
