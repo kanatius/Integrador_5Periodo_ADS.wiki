@@ -189,7 +189,7 @@ A estrutura de retorno é a mesma da **Figura 2:**
 * vetor de objetos - Em casos que haja estabelecimentos cadastrados com os idsEstabelecimentos especificados
 
 #### Estrutura de Retorno
-A estrutura de retorno é um array da estrutura ilustrada na **Figura 4**.
+A estrutura de retorno é um array da estrutura ilustrada na **Figura 5**.
 
 ### Solicitando cadastro de reserva de quarto
 
