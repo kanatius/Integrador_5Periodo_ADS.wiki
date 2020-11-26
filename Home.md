@@ -40,52 +40,101 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 ***
 **Levando em conta as informações da seção de observações importantes, o retorno descrito nos serviços abaixo refere-se apenas à variável de retorno _obj_.**
 ***
+
+
 ### Solicitando todas as reservas de um usuário
+
+#### Informaões Gerais
+
 * Caminho: /api/reservas
 * Funçao: Solicitar dados de todas as reservas de um usuário
 * Requisição: Http
 * Método: Post
 * Formato de retorno: JSON
 
-### Solicitando todas as reservas de um usuário
+#### Parâmetros
+
+* userId - integer - obrigatório - id do usuário
+* userToken - string - obrigatório - token de autorização que pode ser obtido via login no serviço de pagamento
+
+### Solicitando quantidade de reservas desejadas
+
+#### Informaões Gerais
+
 * Caminho: /api/reservasQtd
 * Funçao: Solicitar dados de reserva de usuário definindo a quantidade
 * Requisição: Http
 * Método: Post
 * Formato de retorno: JSON
 
+#### Parâmetros
+
+* userId - integer - obrigatório - id do usuário
+* userToken - string - obrigatório - token de autorização que pode ser obtido via login no serviço de pagamento
+* qtd - integer - obrigatório - Quantidade de reservas desejadas
+* offset - integer - opcional - Posição inicial da contagem na seleção das reservas. Ex: se o offset for 5 e qtd 4, selecionará da quinta até a oitava reserva (reservas 5, 6, 7, 8). Caso não informado, é considerado como 0
+
 ### Solicitando dados de estabelecimentos disponíveis por cidade
+
+#### Informaões Gerais
+
 * Caminho: /api/buscarEstabelecimentosDisponiveis
 * Funçao: Solicitar dados estabelecimentos disponíveis por nome da cidade e período de estadia
 * Requisição: Http
 * Método: Get
 * Formato de retorno: JSON
 
+#### Parâmetros
+
+* cidade - string -
+* dataEntrada - obrigatório - string no formato yyyy-mm-dd - Data de check in desejada
+* dataSaida - obrigatório - string no formato yyyy-mm-dd - Data de check out desejada
+
 ### Solicitando quartos disponíveis de um estabelecimento em determinado período
+
+#### Informaões Gerais
+
 * Caminho: /api/quartosDisponiveis
 * Funçao: Solicitar dados de todos os quartos disponíveis de um estabelecimento em determinado período
 * Requisição: Http
 * Método: Get
 * Formato de retorno: JSON
 
+#### Parâmetros
+
 ### Solicitando informações de um estabelecimento
+
+#### Informaões Gerais
+
 * Caminho: /api/getInfoEstabelecimento
 * Funçao: Solicitar dados de um estabelecimento
 * Requisição: Http
 * Método: Get
 * Formato de retorno: JSON
 
+#### Parâmetros
+
 ### Solicitando informações de vários estabelecimentos
+
+#### Informaões Gerais
+
 * Caminho: /api/getInfoEstabelecimentos
 * Funçao: Solicitar dados de vários estabelecimentos estabelecimento
 * Requisição: Http
 * Método: Get
 * Formato de retorno: JSON
 
+#### Parâmetros
+
 ### Solicitando cadastro de reserva de quarto
+
+#### Informaões Gerais
+
 * Caminho: api/reservarQuarto
 * Funçao: Solicitar cadastro de reserva em um quarto
 * Requisição: Http
 * Método: Post
 * Formato de retorno: JSON
+
+#### Parâmetros
 
