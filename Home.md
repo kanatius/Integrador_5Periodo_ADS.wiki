@@ -1,3 +1,5 @@
+
+***
 # Projeto Integrador referente ao 5º Período do curso de Análise e Desenvolvimento de Sistemas - IFRN Campus Pau dos Ferros
 
 ## Descrição
@@ -21,7 +23,7 @@ O projeto é dividido em 2 partes:
 ## Modelo Lógico do Banco de dados
 ![Modelo Lógico](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/modelo_logico.jpeg)
 
-## Descrição dos Serviços
+## **Serviços**
 
 ### Observações importantes
 
@@ -33,5 +35,15 @@ Em casos que a resposta venha com status true, uma segunda posição é retornad
 
 ![retorno padrão dos serviços](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/retornoPadrao.png)
 
+Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Dados incompletos”; etc.
 
+***
+**Levando em conta as informações da seção de observações importantes, o retorno descrito nos serviços abaixo refere-se apenas à variável de retorno _obj_.**
+***
+### Solicitando todas as reservas de um usuário
+* Caminho: /api/reservas
+* Funçao: Solicitar dados de todas as reservas de um usuário
+* Requisição: Http
+* Método: Post
+* Formato de retorno: JSON
 
