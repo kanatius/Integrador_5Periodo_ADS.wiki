@@ -72,7 +72,7 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * userId - integer - obrigatório - id do usuário
 * userToken - string - obrigatório - token de autorização que pode ser obtido via login no serviço de pagamento
 * qtd - integer - obrigatório - Quantidade de reservas desejadas
-* offset - integer - opcional - Posição inicial da contagem na seleção das reservas. Ex: se o offset for 5 e qtd 4, selecionará da quinta até a oitava reserva (reservas 5, 6, 7, 8). Caso não informado, é considerado como 0
+* offset - integer - opcional - Posição inicial da contagem na seleção das reservas. Ex: se o offset for 1 e qtd 4, selecionará da segunda até a quinta reserva (reservas 1, 2, 3, 4). Caso não informado, é considerado como 0
 
 ### Solicitando dados de estabelecimentos disponíveis por cidade
 
@@ -86,9 +86,9 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 
 #### Parâmetros
 
-* cidade - string -
-* dataEntrada - obrigatório - string no formato yyyy-mm-dd - Data de check in desejada
-* dataSaida - obrigatório - string no formato yyyy-mm-dd - Data de check out desejada
+* cidade - obrigatório - string - nome completo ou parcial da cidade desejada
+* dataEntrada - obrigatório - string no formato yyyy-mm-dd - data de check in desejada
+* dataSaida - obrigatório - string no formato yyyy-mm-dd - data de check out desejada
 
 ### Solicitando quartos disponíveis de um estabelecimento em determinado período
 
@@ -102,6 +102,10 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 
 #### Parâmetros
 
+* idEstabelecimento - obrigatório - integer - id do estabelecimento
+* dataEntrada - obrigatório - string no formato yyyy-mm-dd - data de check in desejada
+* dataSaida - obrigatório - string no formato yyyy-mm-dd - data de check out desejada
+
 ### Solicitando informações de um estabelecimento
 
 #### Informaões Gerais
@@ -114,6 +118,8 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 
 #### Parâmetros
 
+* idEstabelecimento - obrigatório - integer - id do estabelecimento
+
 ### Solicitando informações de vários estabelecimentos
 
 #### Informaões Gerais
@@ -125,6 +131,8 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * Formato de retorno: JSON
 
 #### Parâmetros
+
+* idsEstabelecimentos - obrigatório - array[int] - vetor com ids dos estabelecimentos desejados
 
 ### Solicitando cadastro de reserva de quarto
 
