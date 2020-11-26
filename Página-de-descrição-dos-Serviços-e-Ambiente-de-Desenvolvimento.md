@@ -219,4 +219,4 @@ A estrutura de retorno é um array da estrutura ilustrada na **Figura 5**.
 ***
 A estrutura de retorno desse serviço é a estrutura de retorno dentro do _else_ na **Figura 1**, porém com status _true_ ou _false_, dependendo do resultado da solicitação.
 ***
-## BestRoom, a melhor opção para encontrar um hotel ou pousada ideal para os seus planos ;)
+## BestRoom, a melhor opção para encontrar um hotel ou pousada ideal para os seus planos! ;)
