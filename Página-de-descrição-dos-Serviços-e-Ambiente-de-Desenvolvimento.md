@@ -6,6 +6,10 @@
 
 Projeto para busca e cadastro de reservas em hotéis e pousadas.
 
+## Arquitetura do software
+
+![Diagrama da arquitetura do sistema](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Diagrama%20de%20arquitetura%20do%20software.png)
+
 ## Divisão do Projeto
 
 O projeto é dividido em 2 partes: 
