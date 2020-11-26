@@ -31,7 +31,7 @@ Todos os retornos seguem o padrão de um array com duas posições: “status”
 
 Em casos que a resposta venha com status true, uma segunda posição é retornada: **“obj”**. Essa é a variáveis ou posição do vetor responsável por conter os valores desejados pelo solicitante, sejam esses dados de reservas, estabelecimentos ou quartos. Já em casos de erro, a variável obj não é retornada, e sim uma variável chamada **“mensagem”**, essa contém a mensagem respectiva ao erro ocorrido.
 
-**Fig 1:** Demonstração ilustrativa do retorno esperado pelos serviços
+**Fig 1:** Demonstração ilustrativa do retorno esperado dos serviços
 
 ![retorno padrão dos serviços](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/retornoPadrao.png)
 
