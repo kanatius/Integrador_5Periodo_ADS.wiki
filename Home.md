@@ -47,3 +47,45 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * Método: Post
 * Formato de retorno: JSON
 
+### Solicitando todas as reservas de um usuário
+* Caminho: /api/reservasQtd
+* Funçao: Solicitar dados de reserva de usuário definindo a quantidade
+* Requisição: Http
+* Método: Post
+* Formato de retorno: JSON
+
+### Solicitando dados de estabelecimentos disponíveis por cidade
+* Caminho: /api/buscarEstabelecimentosDisponiveis
+* Funçao: Solicitar dados estabelecimentos disponíveis por nome da cidade e período de estadia
+* Requisição: Http
+* Método: Get
+* Formato de retorno: JSON
+
+### Solicitando quartos disponíveis de um estabelecimento em determinado período
+* Caminho: /api/quartosDisponiveis
+* Funçao: Solicitar dados de todos os quartos disponíveis de um estabelecimento em determinado período
+* Requisição: Http
+* Método: Get
+* Formato de retorno: JSON
+
+### Solicitando informações de um estabelecimento
+* Caminho: /api/getInfoEstabelecimento
+* Funçao: Solicitar dados de um estabelecimento
+* Requisição: Http
+* Método: Get
+* Formato de retorno: JSON
+
+### Solicitando informações de vários estabelecimentos
+* Caminho: /api/getInfoEstabelecimentos
+* Funçao: Solicitar dados de vários estabelecimentos estabelecimento
+* Requisição: Http
+* Método: Get
+* Formato de retorno: JSON
+
+### Solicitando cadastro de reserva de quarto
+* Caminho: api/reservarQuarto
+* Funçao: Solicitar cadastro de reserva em um quarto
+* Requisição: Http
+* Método: Post
+* Formato de retorno: JSON
+
