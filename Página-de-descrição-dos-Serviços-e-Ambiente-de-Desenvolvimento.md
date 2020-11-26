@@ -13,8 +13,8 @@ Projeto para busca e cadastro de reservas em hotéis e pousadas.
 ## Divisão do Projeto
 
 O projeto é dividido em 2 partes: 
-* Web service REST;
-* Plataforma web que consome esse serviço.
+* Web service REST
+* Plataforma web que consome esse serviço
 
 ## Ambiente de desevolvimento
 
