@@ -146,3 +146,6 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 
 #### Parâmetros
 
+* idQuarto -
+* 
+* 
