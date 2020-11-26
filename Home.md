@@ -6,7 +6,7 @@
 
 Projeto para busca e cadastro de reservas em hotéis e pousadas.
 
-## Divisão do projeto
+## Divisão do Projeto
 
 O projeto é dividido em 2 partes: 
 * Web service REST;
@@ -57,6 +57,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * userId - integer - obrigatório - id do usuário
 * userToken - string - obrigatório - token de autorização que pode ser obtido via login no serviço de pagamento
 
+#### Retornos Possíveis
+
+* Array vazio - Em casos que o usuário não tenha reservas cadastradas
+* Array com reservas - Em casos que o usuário tenha reservas cadastradas
+
 ### Solicitando quantidade de reservas desejadas
 
 #### Informaões Gerais
@@ -74,6 +79,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * qtd - integer - obrigatório - Quantidade de reservas desejadas
 * offset - integer - opcional - Posição inicial da contagem na seleção das reservas. Ex: se o offset for 1 e qtd 4, selecionará da segunda até a quinta reserva (reservas 1, 2, 3, 4). Caso não informado, é considerado como 0
 
+#### Retornos Possíveis
+
+* Array vazio - Em casos que o usuário não tenha reservas cadastradas ou offset ultrapassar a quantidade de reservas cadastradas
+* Array com reservas - Em casos que o usuário tenha reservas cadastradas que estão dentro do range (offset-qtd) informado.
+
 ### Solicitando dados de estabelecimentos disponíveis por cidade
 
 #### Informaões Gerais
@@ -89,6 +99,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * cidade - obrigatório - string - nome completo ou parcial da cidade desejada
 * dataEntrada - obrigatório - string no formato yyyy-mm-dd - data de check in desejada
 * dataSaida - obrigatório - string no formato yyyy-mm-dd - data de check out desejada
+
+#### Retornos Possíveis
+
+* Array vazio - Em casos que não haja hoteis disponível na cidade desejada
+* Array dados de estabelecimentos - Em casos que haja estabelecimentos disponíveis na cidade e no período inserido
 
 ### Solicitando quartos disponíveis de um estabelecimento em determinado período
 
@@ -106,6 +121,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * dataEntrada - obrigatório - string no formato yyyy-mm-dd - data de check in desejada
 * dataSaida - obrigatório - string no formato yyyy-mm-dd - data de check out desejada
 
+#### Retornos Possíveis
+
+* Array vazio - Em casos que não haja quartos disponíveis no período especificado
+* Array dados de estabelecimentos - Em casos que haja quartos disponíveis no período especificado
+
 ### Solicitando informações de um estabelecimento
 
 #### Informaões Gerais
@@ -120,6 +140,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 
 * idEstabelecimento - obrigatório - integer - id do estabelecimento
 
+#### Retornos Possíveis
+
+* null - Em casos que não haja estabelecimento cadastrado com o idEstabelecimento especificado
+* objeto - Em casos que haja estabelecimento cadastrado com o idEstabelecimento especificado
+
 ### Solicitando informações de vários estabelecimentos
 
 #### Informaões Gerais
@@ -133,6 +158,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 #### Parâmetros
 
 * idsEstabelecimentos - obrigatório - array[int] - vetor com ids dos estabelecimentos desejados
+
+#### Retornos Possíveis
+
+* vetor vazio - Em casos que não haja estabelecimento cadastrado com os idsEstabelecimentos especificados
+* vetor de objetos - Em casos que haja estabelecimentos cadastrados com os idsEstabelecimentos especificados
 
 ### Solicitando cadastro de reserva de quarto
 
@@ -151,3 +181,9 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * dataSaida - obrigatório - string no formato yyyy-mm-dd - data de check out
 * usuarioId - obrigatório - integer - id do usuário que pode ser adquirido via login no serviço de pagamento
 * usuarioToken - obrigatório - string - token de autenticação que pode ser adquirido no serviço de pagamento
+
+
+#### Retornos Possíveis
+
+* mensagem de sucesso - “Reserva cadastrada com sucesso!”
+* mensagem de erro - Mensagem descritiva do erro ocorrido
