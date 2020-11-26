@@ -31,7 +31,7 @@ Todos os retornos seguem o padrão de um array com duas posições: “status”
 
 Em casos que a resposta venha com status true, uma segunda posição é retornada: **“obj”**. Essa é a variáveis ou posição do vetor responsável por conter os valores desejados pelo solicitante, sejam esses dados de reservas, estabelecimentos ou quartos. Já em casos de erro, a variável obj não é retornada, e sim uma variável chamada **“mensagem”**, essa contém a mensagem respectiva ao erro ocorrido.
 
-**Fig 1:** Demonstração ilustrativa do retorno esperado dos serviços
+**Figura 1:** Demonstração ilustrativa do retorno esperado dos serviços
 
 ![retorno padrão dos serviços](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/retornoPadrao.png)
 
@@ -62,6 +62,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * Array vazio - Em casos que o usuário não tenha reservas cadastradas
 * Array com reservas - Em casos que o usuário tenha reservas cadastradas
 
+#### Estrutura de Retorno
+**Figura 2:** Estrutura de retorno de reservas de usuário
+
+![Estrutura de retorno de Reservas de Usuário](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/retornoReserva.png)
+
 ### Solicitando quantidade de reservas desejadas
 
 #### Informaões Gerais
@@ -84,6 +89,10 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * Array vazio - Em casos que o usuário não tenha reservas cadastradas ou offset ultrapassar a quantidade de reservas cadastradas
 * Array com reservas - Em casos que o usuário tenha reservas cadastradas que estão dentro do range (offset-qtd) informado.
 
+#### Estrutura de Retorno
+
+A estrutura de retorno é a mesma da **Figura 2:**
+
 ### Solicitando dados de estabelecimentos disponíveis por cidade
 
 #### Informaões Gerais
@@ -104,6 +113,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 
 * Array vazio - Em casos que não haja hoteis disponível na cidade desejada
 * Array dados de estabelecimentos - Em casos que haja estabelecimentos disponíveis na cidade e no período inserido
+
+#### Estrutura de Retorno
+**Figura 3:** Estrutura de retorno de estabelecimentos disponíveis
+
+![Estrutura de retorno dos estabelecimentos diponíveis](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/retorno%20estabelecimentos%20disponiveis.PNG)
 
 ### Solicitando quartos disponíveis de um estabelecimento em determinado período
 
@@ -126,6 +140,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * Array vazio - Em casos que não haja quartos disponíveis no período especificado
 * Array dados de estabelecimentos - Em casos que haja quartos disponíveis no período especificado
 
+#### Estrutura de Retorno
+**Figura 4:** Estrutura de retorno de quartos disponíveis
+
+![Estrutura de retorno de quartos disponíveis](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/retorno%20quartos%20diponiveis.PNG)
+
 ### Solicitando informações de um estabelecimento
 
 #### Informaões Gerais
@@ -144,6 +163,11 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 
 * null - Em casos que não haja estabelecimento cadastrado com o idEstabelecimento especificado
 * objeto - Em casos que haja estabelecimento cadastrado com o idEstabelecimento especificado
+
+#### Estrutura de Retorno
+**Figura 5:** Estrutura de retorno de dados de um estabelecimento
+
+![Estrutura de retorno de dados de um estabelecimento](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/retorno%20infoEstabelecimento.png)
 
 ### Solicitando informações de vários estabelecimentos
 
@@ -164,6 +188,9 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * vetor vazio - Em casos que não haja estabelecimento cadastrado com os idsEstabelecimentos especificados
 * vetor de objetos - Em casos que haja estabelecimentos cadastrados com os idsEstabelecimentos especificados
 
+#### Estrutura de Retorno
+A estrutura de retorno é um array da estrutura ilustrada na **Figura 4**.
+
 ### Solicitando cadastro de reserva de quarto
 
 #### Informaões Gerais
@@ -182,8 +209,10 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 * usuarioId - obrigatório - integer - id do usuário que pode ser adquirido via login no serviço de pagamento
 * usuarioToken - obrigatório - string - token de autenticação que pode ser adquirido no serviço de pagamento
 
-
 #### Retornos Possíveis
 
 * mensagem de sucesso - “Reserva cadastrada com sucesso!”
 * mensagem de erro - Mensagem descritiva do erro ocorrido
+
+#### Estrutura de Retorno
+
