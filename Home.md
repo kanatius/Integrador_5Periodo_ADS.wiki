@@ -146,6 +146,8 @@ Exemplos de possíveis mensagens de erro: “Usuário não autenticado”; “Da
 
 #### Parâmetros
 
-* idQuarto -
-* 
-* 
+* idQuarto - obrigatório - integer - id do quarto desejado
+* dataEntrada - obrigatório - string no formato yyyy-mm-dd - data de check in
+* dataSaida - obrigatório - string no formato yyyy-mm-dd - data de check out
+* usuarioId - obrigatório - integer - id do usuário que pode ser adquirido via login no serviço de pagamento
+* usuarioToken - obrigatório - string - token de autenticação que pode ser adquirido no serviço de pagamento
