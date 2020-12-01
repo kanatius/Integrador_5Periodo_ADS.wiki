@@ -1,6 +1,5 @@
 
 ***
-# Projeto Integrador referente ao 5º Período do curso de Análise e Desenvolvimento de Sistemas - IFRN Campus Pau dos Ferros
 # Apresentação do projeto e seus serviços
 
 ## Descrição do projeto
