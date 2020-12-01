@@ -1,5 +1,3 @@
-# Descrição do Ambiente
-
 ## Versões dos projetos
 
 No website é usado a versão do Laravel 8.16.1, enquanto no serviço, a versão 8.11.2. Dessa forma, certifique-se que tenha a versão do PHP 7.3 ou superior para o uso das funcionalidades do laravel.
