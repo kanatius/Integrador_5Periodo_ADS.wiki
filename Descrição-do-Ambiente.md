@@ -90,7 +90,7 @@ Depois:
 ![.env depois](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/Descri%C3%A7%C3%A3o%20ambiente%20integrador%205o%20periodo/.env%20depois.png)
 
 
-Agora para testarmos a aplicação, iremos executar o servidor do website e do serviço.
+Agora para testarmos a aplicação, iremos executar os servidores do website e do serviço.
 
 Use o comando **php artisan serve** na pasta WebSite para servir a plataforma na porta 8000.
 
