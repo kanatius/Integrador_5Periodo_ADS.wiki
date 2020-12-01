@@ -74,7 +74,7 @@ Pronto! Já temos todas as tabelas criadas e dados iniciais inseridos!
 ![database criado e dados inseridos](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/Descri%C3%A7%C3%A3o%20ambiente%20integrador%205o%20periodo/banco%20criado%20e%20dados%20inseridos.PNG)
 
 
-Agora vamos configurar o serviço para utilizar o banco criado!
+Agora vamos configurar o serviço para utilizar o banco criado:
 
 Na pasta root do serviço (Pasta Service), encontre o arquivo .env e insira os dados do banco que acabamos de criar.
 
