@@ -14,7 +14,8 @@ Para baixar o projeto iremos usar o Git bash. Ao abrir o bash clone o projeto. o
 
 ![onde achar o link para clonar o projeto](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/Descri%C3%A7%C3%A3o%20ambiente%20integrador%205o%20periodo/git%20clone%20onde%20achar.PNG)
 
-Assim temos o comando: 
+Assim temos o comando:
+ 
 **git clone https://github.com/kanatius/Integrador_5Periodo_ADS.git**
 
 ![projeto clonado](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/Descri%C3%A7%C3%A3o%20ambiente%20integrador%205o%20periodo/projeto%20clonado.png)
@@ -71,7 +72,7 @@ Use o comando **php artisan serve** na pasta WebSite para servir a plataforma na
 
 ![php artisan serve Website](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/Descri%C3%A7%C3%A3o%20ambiente%20integrador%205o%20periodo/artisan%20serve%20website.png)
 
-Use o comando **php artisan serve --port=700** na pasta Service para servir do webservice na porta 7000. 
+Use o comando **php artisan serve --port=700** na pasta Service para servir o webservice na porta 7000. 
 
 Obs: O website está fazendo as solicitações para a porta 7000, caso queira mudar, certifique-se de mudar a porta nas requisições feitas nos controladores da aplicação web.
 
