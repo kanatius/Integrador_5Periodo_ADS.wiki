@@ -31,7 +31,7 @@ O projeto é dividido em 2 partes:
 
 ### Observações importantes
 
-Todos os retornos seguem o padrão de um array com duas posições: “status” e “mensagem” / ”obj”. Em caso de insucesso na solicitação, a posição status recebe valor booleano false, e se a solicitação foi realizada com sucesso, status tem valor booleano false.
+Todos os retornos seguem o padrão de um array com duas posições: “status” e “mensagem” / ”obj”. Em caso de insucesso na solicitação, a posição status recebe valor booleano false, e se a solicitação foi realizada com sucesso, status tem valor booleano true.
 
 Em casos que a resposta venha com status true, uma segunda posição é retornada: **“obj”**. Essa é a variáveis ou posição do vetor responsável por conter os valores desejados pelo solicitante, sejam esses dados de reservas, estabelecimentos ou quartos. Já em casos de erro, a variável obj não é retornada, e sim uma variável chamada **“mensagem”**, essa contém a mensagem respectiva ao erro ocorrido.
 
