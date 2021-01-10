@@ -10,7 +10,7 @@ Após instalar o composer, rode o comando composer global require laravel/instal
 
 ## Baixando o projeto
 
-Para baixar o projeto iremos usar o Git bash. Ao abrir o bash clone o projeto. o comando clonar o projeto está disponível no botão Code do github.
+Para baixar o projeto iremos usar o Git bash. Ao abrir o bash, clone o projeto. O comando clonar o projeto está disponível no botão Code do github.
 
 
 ![onde achar o link para clonar o projeto](https://github.com/kanatius/Integrador_5Periodo_ADS/blob/master/Documentation/Imagens/Wiki/Descri%C3%A7%C3%A3o%20ambiente%20integrador%205o%20periodo/git%20clone%20onde%20achar.PNG)
