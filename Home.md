@@ -6,7 +6,7 @@ LINK para a utilização do serviço: https://service-integrador-5-periodo.herok
 
 
 ***
-# Apresentação do projeto e seus serviços
+# Apresentação do projeto
 
 ## Descrição do projeto
 
