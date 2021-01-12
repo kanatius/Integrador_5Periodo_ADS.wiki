@@ -2,6 +2,14 @@
 
 No website é usado a versão do Laravel 8.16.1, enquanto no serviço, a versão 8.11.2. Dessa forma, certifique-se que tenha a versão do PHP 7.3 ou superior para o uso das funcionalidades do laravel.
 
+## Ambiente de desevolvimento
+
+* Versão do PHP usada durante o desenvolvimento: PHP 7.4.2
+* Website: Laravel Framework 8.16.1
+* Serviço: Laravel Framework 8.11.2
+* SGBD: PostgreSQL 12.2
+* (+ Bootstrap 4.0.0, Jquery 3.5.1)
+
 ## Instalando o Laravel
 
 Composer:  necessário para gerenciar as dependências do laravel, disponível em https://getcomposer.org/. Certifique-se de marcar a opção de adicionar a variável composer às variáveis de ambiente
