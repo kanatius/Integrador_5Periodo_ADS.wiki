@@ -4,6 +4,7 @@
 
 LINK para a utilização do serviço: https://service-integrador-5-periodo.herokuapp.com/
 
+Layouted by: [Jakeline Freitas](https://github.com/jakeline-freitas)
 
 ***
 # Apresentação do projeto
